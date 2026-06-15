@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silagani Rupesh - Data Analyst</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Portfolio of Silagani Rupesh, a Data Analyst specializing in SQL, Python, Power BI, and transforming raw data into actionable insights.">
+    <meta name="keywords"
+        content="Data Analyst, Python, SQL, Power BI, Tableau, Machine Learning, Silagani Rupesh, Data Analytics">
+    <meta name="author" content="Rupesh Silagani">
+
+    <!-- Google Fonts: Outfit for Headings, Inter for Body text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Devicon CDN for skill logos -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+
+    <!-- Background Animated Grid -->
+    <canvas id="bg-canvas"></canvas>
+    <div class="bg-grid"></div>
+    <div class="noise-overlay"></div>
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+    <div class="glow-orb orb-4"></div>
+
+    <header class="glass-nav">
+        <nav class="container">
+            <div class="logo">SR<span>.</span></div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about" class="nav-item">About</a></li>
+                <li><a href="#education" class="nav-item">Education</a></li>
+                <li><a href="#skills" class="nav-item">Skills</a></li>
+                <li><a href="#experience" class="nav-item">Experience</a></li>
+                <li><a href="#projects" class="nav-item">Projects</a></li>
+                <li><a href="#certifications" class="nav-item">Certifications</a></li>
+                <li><a href="#contact" class="btn-primary-sm nav-item">Contact Me</a></li>
+            </ul>
+            <div class="nav-actions">
+                <!-- Theme Switcher -->
+                <div class="theme-switcher" id="theme-switcher">
+                    <button class="theme-btn" id="theme-btn" aria-label="Change Theme" aria-haspopup="true"
+                        aria-expanded="false">
+                        <svg class="theme-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" />
+                            <circle cx="12" cy="6" r="1.5" fill="currentColor" />
+                            <circle cx="7.5" cy="7.5" r="1.5" fill="currentColor" />
+                            <circle cx="6" cy="12" r="1.5" fill="currentColor" />
+                            <circle cx="7.5" cy="16.5" r="1.5" fill="currentColor" />
+                            <circle cx="12" cy="18" r="1.5" fill="currentColor" />
+                        </svg>
+                    </button>
+                    <div class="theme-dropdown" id="theme-dropdown">
+                        <button class="theme-opt active" data-theme-id="default">
+                            <span class="theme-dot-indicator"
+                                style="background: linear-gradient(135deg, #38bdf8, #818cf8);"></span>
+                            Dark Analytics
+                        </button>
+                        <button class="theme-opt" data-theme-id="aurora">
+                            <span class="theme-dot-indicator"
+                                style="background: linear-gradient(135deg, #2dd4bf, #4ade80);"></span>
+                            Midnight Aurora
+                        </button>
+                        <button class="theme-opt" data-theme-id="sunset">
+                            <span class="theme-dot-indicator"
+                                style="background: linear-gradient(135deg, #fb923c, #f472b6);"></span>
+                            Sunset Eclipse
+                        </button>
+                        <button class="theme-opt" data-theme-id="light">
+                            <span class="theme-dot-indicator"
+                                style="background: linear-gradient(135deg, #2563eb, #7c3aed);"></span>
+                            Light Minimalist
+                        </button>
+                    </div>
+                </div>
+                <!-- Hamburger Button -->
+                <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="container">
+            <div class="hero-wrapper">
+                <div class="hero-content fade-in-up">
+                    <div class="hero-badge">&#x1F7E2; Available for Work &middot; June 2026</div>
+                    <h1 class="title">Hi, I'm <span class="highlight">Silagani Rupesh</span></h1>
+                    <h2 class="subtitle">Data Analyst</h2>
+                    <p class="hero-description">
+                        Transforming raw data into actionable insights. I specialize in SQL, Python, and Power BI to
+                        automate workflows, build dynamic dashboards, and drive business decisions.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="Rupesh_Silagani_Resume.pdf" target="_blank" class="btn-primary">Download Resume</a>
+                        <a href="#projects" class="btn-secondary">View My Work</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper fade-in-up delay-1">
+                    <img src="profile.jpg" alt="Silagani Rupesh" class="hero-profile-img"
+                        onerror="this.style.display='none'">
+                    <div class="hero-img-glow"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats/Quick Info (ATS Friendly) -->
+        <section id="stats" class="container fade-in-up">
+            <div class="stats-grid glass-card">
+                <div class="stat-item">
+                    <h3>2+</h3>
+                    <p>Years Tech Focus</p>
+                </div>
+                <div class="stat-item">
+                    <h3>5K+</h3>
+                    <p>Records Processed</p>
+                </div>
+                <div class="stat-item">
+                    <h3>8.27</h3>
+                    <p>CGPA (B.Tech CSE)</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="container fade-in-up">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <p>Passionate data professional with a drive to turn complex datasets into clear, actionable insights.
+                </p>
+            </div>
+            <div class="about-grid glass-card hover-glow">
+                <div class="about-text">
+                    <p>
+                        I'm <strong>Silagani Rupesh</strong>, a Data Analyst with a B.Tech in Computer Science from
+                        <strong>Kalasalingam Academy of Research and Education</strong> (CGPA: 8.27).
+                        I bring hands-on experience from my internship at <strong>Vangrove Tech Private
+                            Limited</strong>,
+                        where I built data pipelines, Power BI dashboards, and applied machine learning to real business
+                        problems.
+                    </p>
+                    <p>
+                        My core strengths lie in <strong>SQL, Python, and Power BI</strong> — tools I use daily to
+                        automate workflows, ensure data quality, and deliver dashboards that drive decisions. I've also
+                        published research on hotel recommendation systems (IEEE).
+                    </p>
+                    <p>
+                        I'm currently based in <strong>Hyderabad, India</strong> and actively seeking full-time
+                        <strong>Data Analyst</strong> roles — open to remote and on-site opportunities.
+                    </p>
+                </div>
+                <div class="about-highlights">
+                    <div class="about-highlight-item">
+                        <span class="highlight-icon">🎓</span>
+                        <div>
+                            <strong>B.Tech CSE</strong>
+                            <span>Kalasalingam University, 2025</span>
+                        </div>
+                    </div>
+                    <div class="about-highlight-item">
+                        <span class="highlight-icon">💼</span>
+                        <div>
+                            <strong>Junior Data Analyst Intern</strong>
+                            <span>Vangrove Tech, Aug 2025 – Jan 2026</span>
+                        </div>
+                    </div>
+                    <div class="about-highlight-item">
+                        <span class="highlight-icon">📄</span>
+                        <div>
+                            <strong>IEEE Published Research</strong>
+                            <span>Hotel Recommendation System</span>
+                        </div>
+                    </div>
+                    <div class="about-highlight-item">
+                        <span class="highlight-icon">📍</span>
+                        <div>
+                            <strong>Hyderabad, India</strong>
+                            <span>Open to Remote & On-site</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="container fade-in-up">
+            <div class="section-header">
+                <h2><span style="color:var(--text-primary);">My</span> <span class="grad-text">Education</span></h2>
+            </div>
+
+            <div class="edu-card glass-card hover-glow">
+                <!-- Left content -->
+                <div class="edu-card-body">
+                    <div class="edu-degree-badge">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                            <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                        </svg>
+                        B.TECH IN COMPUTER SCIENCE ENGINEERING
+                    </div>
+
+                    <h3 class="edu-card-title">Kalasalingam Academy of Research and<br>Education (KARE)</h3>
+
+                    <div class="edu-meta-row">
+                        <span class="edu-meta-item">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="3" y="4" width="18" height="18" rx="2" />
+                                <line x1="16" y1="2" x2="16" y2="6" />
+                                <line x1="8" y1="2" x2="8" y2="6" />
+                                <line x1="3" y1="10" x2="21" y2="10" />
+                            </svg>
+                            2020 — 2024
+                        </span>
+                        <span class="edu-meta-item">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                            Tamil Nadu, India
+                        </span>
+                        <span class="edu-meta-item edu-cgpa">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+                            </svg>
+                            CGPA: 8.27
+                        </span>
+                    </div>
+
+                    <p class="edu-specialization">Specialization in Data Science</p>
+
+                    <div class="edu-bullets-grid">
+                        <ul class="edu-bullet-col">
+                            <li>Specialized in Machine Learning and Data Analytics</li>
+                            <li>Completed research on Hotel Recommendation Systems</li>
+                        </ul>
+                        <ul class="edu-bullet-col">
+                            <li>Participated in multiple University-level Hackathons</li>
+                            <li>IEEE Published Research — ICCCNT 2023</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Right — University Logo -->
+                <div class="edu-logo-box">
+                    <img src="kare-logo.png" alt="KARE Logo"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="edu-logo-fallback" style="display:none;">
+                        <span>KARE</span>
+                        <small>Kalasalingam University</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="container">
+            <div class="section-header fade-in-up">
+                <h2>My Skills & Mastery</h2>
+                <p>The tools and technologies I use to extract value from data.</p>
+            </div>
+            <!-- Category Tabs -->
+            <div class="skills-tabs fade-in-up delay-1">
+                <button class="tab-btn active" data-filter="all">All Skills</button>
+                <button class="tab-btn" data-filter="programming">Programming</button>
+                <button class="tab-btn" data-filter="analysis">Data Analysis</button>
+                <button class="tab-btn" data-filter="visualization">Visualization</button>
+                <button class="tab-btn" data-filter="tools">Databases & Tools</button>
+            </div>
+
+            <div class="skills-grid-creative fade-in-up delay-2">
+                <!-- Python -->
+                <div class="skill-card-creative glass-card hover-glow" data-category="programming">
+                    <div class="skill-badge">LANGUAGES</div>
+                    <div class="skill-icon-box">
+                        <i class="devicon-python-plain colored"></i>
+                    </div>
+                    <h3 class="skill-title">Python</h3>
+                    <p class="skill-subtitle" style="color: var(--accent-cyan);">DATA ENGINEERING</p>
+                    <div class="skill-power-meta">
+                        <span class="power-label">POWER LEVEL</span>
+                        <span class="power-percent">94%</span>
+                    </div>
+                    <div class="skill-progress-wrapper">
+                        <div class="skill-progress-bar" data-width="94%" style="--progress-color: var(--accent-cyan);">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pandas -->
+                <div class="skill-card-creative glass-card hover-glow" data-category="programming">
+                    <div class="skill-badge">LIBRARIES</div>
+                    <div class="skill-icon-box">
+                        <i class="devicon-pandas-plain" style="color: #ffffff;"></i>
+                    </div>
+                    <h3 class="skill-title">Pandas</h3>
+                    <p class="skill-subtitle" style="color: var(--accent-cyan);">DATA MANIPULATION</p>
+                    <div class="skill-power-meta">
+                        <span class="power-label">POWER LEVEL</span>
+                        <span class="power-percent">88%</span>
+                    </div>
+                    <div class="skill-progress-wrapper">
+                        <div class="skill-progress-bar" data-width="88%" style="--progress-color: var(--accent-cyan);">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- NumPy -->
+                <div class="skill-card-creative glass-card hover-glow" data-category="programming">
+                    <div class="skill-badge">LIBRARIES</div>
+                    <div class="skill-icon-box">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="3" y="3" width="8" height="8" rx="1.5" fill="#4c8cb5" />
+                            <rect x="13" y="3" width="8" height="8" rx="1.5" fill="#4e9b72" />
+                            <rect x="3" y="13" width="8" height="8" rx="1.5" fill="#e17c24" />
+                            <rect x="13" y="13" width="8" height="8" rx="1.5" fill="#4c8cb5" />
+                        </svg>
+                    </div>
+                    <h3 class="skill-title">NumPy</h3>
+                    <p class="skill-subtitle" style="color: var(--accent-cyan);">NUMERICAL COMPUTING</p>
+                    <div class="skill-power-meta">
+                        <span class="power-label">POWER LEVEL</span>
+                        <span class="power-percent">85%</span>
+                    </div>
+                    <div class="skill-progress-wrapper">
+                        <div class="skill-progress-bar" data-width="85%" style="--progress-color: var(--accent-cyan);">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Scikit-learn -->
+                <div class="skill-card-creative glass-card hover-glow" data-category="programming">
+                    <div class="skill-badge">FRAMEWORKS</div>
+                    <div class="skill-icon-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" style="stroke: #00e5ff;">
+                            <circle cx="18" cy="8" r="3"></circle>
+                            <circle cx="6" cy="18" r="3"></circle>
+                            <circle cx="18" cy="18" r="3"></circle>
+                            <circle cx="6" cy="8" r="3"></circle>
+                            <line x1="9" y1="8" x2="15" y2="8"></line>
+                            <line x1="9" y1="18" x2="15" y2="18"></line>
+                            <line x1="18" y1="11" x2="18" y2="15"></line>
+                            <line x1="6" y1="11" x2="6" y2="15"></line>
+                        </svg>
+                    </div>
+                    <h3 class="skill-title">Scikit-learn</h3>
+                    <p class="skill-subtitle" style="color: var(--accent-purple);">MACHINE LEARNING</p>
+                    <div class="skill-power-meta">
+                        <span class="power-label">POWER LEVEL</span>
+                        <span class="power-percent">88%</span>
+                    </div>
+                    <div class="skill-progress-wrapper">
+                        <div class="skill-progress-bar" data-width="88%"
+                            style="--progress-color: var(--accent-purple);"></div>
+                    </div>
+                </div>
+
+                <!-- SQL -->
+                <div class="skill-card-creative glass-card hover-glow" data-category="programming">
+                    <div class="skill-badge">LANGUAGES</div>
+                    <div class="skill-icon-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" style="stroke: #a78bfa;">
+                            <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                            <path d="M3 5V19A9 3 0 0 0 21 19V5"></path>
+                            <path d="M3 12A9 3 0 0 0 21 12"></path>
+                        </svg>
+                    </div>
+                    <h3 class="skill-title">SQL</h3>
+                    <p class="skill-subtitle" style="color: var(--accent-cyan);">DATABASE QUERYING</p>
+                    <div class="skill-power-meta">
+                        <span class="power-label">POWER LEVEL</span>
+                        <span class="power-percent">96%</span>
+                    </div>
+                    <div class="skill-progress-wrapper">
+                        <div class="skill-progress-bar" data-width="96%" style="--progress-color: var(--accent-cyan);">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EDA -->
+                <div class="skill-card-creative glass-card hover-glow" data-category="analysis">
+                    <div class="skill-badge">METHODOLOGY</div>
+                    <div class="skill-icon-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" style="stroke: #00e5ff;">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                            <line x1="11" y1="8" x2="11" y2="14"></line>
+                            <line x1="8" y1="11" x2="14" y2="11"></line>
+                        </svg>
+                    </div>
+                    <h3 class="skill-title">EDA</h3>
+                    <p class="skill-subtitle" style="color: var(--accent-cyan);">EXPLORATORY ANALYSIS</p>
+                    <div class="skill-power-meta">
+                        <span class="power-label">POWER LEVEL</span>
+                        <span class="power-percent">92%</span>
+                    </div>
+                    <div class="skill-progress-wrapper">
+                        <div class="skill-progress-bar" data-width="92%" style="--progress-color: var(--accent-cyan);">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Data Cleaning -->
+                <div class="skill-card-creative glass-card hover-glow" data-category="analysis">
+                    <div class="skill-badge">METHODOLOGY</div>
+                    <div class="skill-icon-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" style="stroke: #fbbf24;">
+                            <path d="M18 3L21 6L8 19L5 16L18 3Z"></path>
+                            <path d="M3 21L5 19"></path>
+                            <path d="M12 9L15 12"></path>
+                        </svg>
+                    </div>
+                    <h3 class="skill-title">Data Cleaning</h3>
+                    <p class="skill-subtitle" style="color: #fbbf24;">DATA PREPROCESSING</p>
+                    <div class="skill-power-meta">
+                        <span class="power-label">POWER LEVEL</span>
+                        <span class="power-percent">90%</span>
+                    </div>
+                    <div class="skill-progress-wrapper">
+                        <div class="skill-progress-bar" data-width="90%" style="--progress-color: #fbbf24;"></div>
+                    </div>
+                </div>
+
+                <!-- ETL Pipelines -->
+                <div class="skill-card-creative glass-card hover-glow" data-category="analysis">
+                    <div class="skill-badge">PIPELINES</div>
+                    <div class="skill-icon-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" style="stroke: #22c55e;">
+                            <path d="M4 12V4H20V12"></path>
+                            <path d="M12 12V20"></path>
+                            <polyline points="8 16 12 20 16 16"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="skill-title">ETL Pipelines</h3>
+                    <p class="skill-subtitle" style="color: #22c55e;">DATA INTEGRATION</p>
+                    <div class="skill-power-meta">
+                        <span class="power-label">POWER LEVEL</span>
+                        <span class="power-percent">90%</span>
+                    </div>
+                    <div class="skill-progress-wrapper">
+                        <div class="skill-progress-bar" data-width="90%" style="--progress-color: #22c55e;"></div>
+                    </div>
+                </div>
+
+                <!-- Statistical Analysis -->
+                <div class="skill-card-creative glass-card hover-glow" data-category="analysis">
+                    <div class="skill-badge">METHODOLOGY</div>
+                    <div class="skill-icon-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" style="stroke: #a78bfa;">
+                            <path d="M3 3V21H21"></path>
+                            <path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3"></path>
+                        </svg>
+                    </div>
+                    <h3 class="skill-title">Statistical Analysis</h3>
+                    <p class="skill-subtitle" style="color: var(--accent-purple);">STATISTICAL MODELING</p>
+                    <div class="skill-power-meta">
+                        <span class="power-label">POWER LEVEL</span>
+                        <span class="power-percent">85%</span>
+                    </div>
+                    <div class="skill-progress-wrapper">
+                        <div class="skill-progress-bar" data-width="85%"
+                            style="--progress-color: var(--accent-purple);"></div>
+                    </div>
+                </div>
+
+                <!-- Power BI -->
+                <div class="skill-card-creative glass-card hover-glow" data-category="visualization">
+                    <div class="skill-badge">TOOLS</div>
+                    <div class="skill-icon-box">
+                        <img src="powerbi-logo.jfif" alt="Power BI" class="dark-logo">
+                    </div>
+                    <h3 class="skill-title">Power BI</h3>
+                    <p class="skill-subtitle" style="color: #fbbf24;">BUSINESS INTELLIGENCE</p>
+                    <div class="skill-power-meta">
+                        <span class="power-label">POWER LEVEL</span>
+                        <span class="power-percent">93%</span>
+                    </div>
+                    <div class="skill-progress-wrapper">
+                        <div class="skill-progress-bar" data-width="93%" style="--progress-color: #fbbf24;"></div>
+                    </div>
+                </div>
+
+                <!-- Tableau -->
+                <div class="skill-card-creative glass-card hover-glow" data-category="visualization">
+                    <div class="skill-badge">TOOLS</div>
+                    <div class="skill-icon-box">
+                        <img src="tableau-logo.png" alt="Tableau" class="dark-logo">
+                    </div>
+                    <h3 class="skill-title">Tableau</h3>
+                    <p class="skill-subtitle" style="color: var(--accent-cyan);">DATA VISUALIZATION</p>
+                    <div class="skill-power-meta">
+                        <span class="power-label">POWER LEVEL</span>
+                        <span class="power-percent">91%</span>
+                    </div>
+                    <div class="skill-progress-wrapper">
+                        <div class="skill-progress-bar" data-width="91%" style="--progress-color: var(--accent-cyan);">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Excel Dashboards -->
+                <div class="skill-card-creative glass-card hover-glow" data-category="visualization">
+                    <div class="skill-badge">TOOLS</div>
+                    <div class="skill-icon-box">
+                        <img src="excel-logo.jfif" alt="Excel" class="dark-logo">
+                    </div>
+                    <h3 class="skill-title">Excel Dashboards</h3>
+                    <p class="skill-subtitle" style="color: #22c55e;">SPREADSHEET REPORTING</p>
+                    <div class="skill-power-meta">
+                        <span class="power-label">POWER LEVEL</span>
+                        <span class="power-percent">95%</span>
+                    </div>
+                    <div class="skill-progress-wrapper">
+                        <div class="skill-progress-bar" data-width="95%" style="--progress-color: #22c55e;"></div>
+                    </div>
+                </div>
+
+                <!-- Pivot Tables -->
+                <div class="skill-card-creative glass-card hover-glow" data-category="visualization">
+                    <div class="skill-badge">TOOLS</div>
+                    <div class="skill-icon-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" style="stroke: #fbbf24;">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="9" y1="3" x2="9" y2="21"></line>
+                            <line x1="3" y1="9" x2="21" y2="9"></line>
+                        </svg>
+                    </div>
+                    <h3 class="skill-title">Pivot Tables</h3>
+                    <p class="skill-subtitle" style="color: #22c55e;">DATA SUMMARIZATION</p>
+                    <div class="skill-power-meta">
+                        <span class="power-label">POWER LEVEL</span>
+                        <span class="power-percent">88%</span>
+                    </div>
+                    <div class="skill-progress-wrapper">
+                        <div class="skill-progress-bar" data-width="88%" style="--progress-color: #22c55e;"></div>
+                    </div>
+                </div>
+
+                <!-- MySQL -->
+                <div class="skill-card-creative glass-card hover-glow" data-category="tools">
+                    <div class="skill-badge">DATABASE</div>
+                    <div class="skill-icon-box">
+                        <i class="devicon-mysql-plain colored"></i>
+                    </div>
+                    <h3 class="skill-title">MySQL</h3>
+                    <p class="skill-subtitle" style="color: var(--accent-cyan);">DATABASE DESIGN</p>
+                    <div class="skill-power-meta">
+                        <span class="power-label">POWER LEVEL</span>
+                        <span class="power-percent">95%</span>
+                    </div>
+                    <div class="skill-progress-wrapper">
+                        <div class="skill-progress-bar" data-width="85%" style="--progress-color: var(--accent-cyan);">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Query Optimization -->
+                <div class="skill-card-creative glass-card hover-glow" data-category="tools">
+                    <div class="skill-badge">DATABASE</div>
+                    <div class="skill-icon-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" style="stroke: #00e5ff;">
+                            <path d="M2 12A10 10 0 0 1 18 3.5"></path>
+                            <path d="M22 12A10 10 0 0 1 6 20.5"></path>
+                            <line x1="12" y1="12" x2="19" y2="5"></line>
+                            <circle cx="12" cy="12" r="2"></circle>
+                        </svg>
+                    </div>
+                    <h3 class="skill-title">Query Optimization</h3>
+                    <p class="skill-subtitle" style="color: var(--accent-cyan);">PERFORMANCE TUNING</p>
+                    <div class="skill-power-meta">
+                        <span class="power-label">POWER LEVEL</span>
+                        <span class="power-percent">86%</span>
+                    </div>
+                    <div class="skill-progress-wrapper">
+                        <div class="skill-progress-bar" data-width="86%" style="--progress-color: var(--accent-cyan);">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Git -->
+                <div class="skill-card-creative glass-card hover-glow" data-category="tools">
+                    <div class="skill-badge">TOOLS</div>
+                    <div class="skill-icon-box">
+                        <i class="devicon-git-plain colored"></i>
+                    </div>
+                    <h3 class="skill-title">Git</h3>
+                    <p class="skill-subtitle" style="color: var(--accent-purple);">VERSION CONTROL</p>
+                    <div class="skill-power-meta">
+                        <span class="power-label">POWER LEVEL</span>
+                        <span class="power-percent">85%</span>
+                    </div>
+                    <div class="skill-progress-wrapper">
+                        <div class="skill-progress-bar" data-width="85%"
+                            style="--progress-color: var(--accent-purple);"></div>
+                    </div>
+                </div>
+
+                <!-- Jupyter Notebook -->
+                <div class="skill-card-creative glass-card hover-glow" data-category="tools">
+                    <div class="skill-badge">TOOLS</div>
+                    <div class="skill-icon-box">
+                        <i class="devicon-jupyter-plain colored"></i>
+                    </div>
+                    <h3 class="skill-title">Jupyter Notebook</h3>
+                    <p class="skill-subtitle" style="color: var(--accent-purple);">INTERACTIVE DEVELOPMENT</p>
+                    <div class="skill-power-meta">
+                        <span class="power-label">POWER LEVEL</span>
+                        <span class="power-percent">85%</span>
+                    </div>
+                    <div class="skill-progress-wrapper">
+                        <div class="skill-progress-bar" data-width="85%"
+                            style="--progress-color: var(--accent-purple);"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="container">
+            <div class="section-header fade-in-up">
+                <h2>Professional Experience</h2>
+            </div>
+
+            <!-- Current Status Banner -->
+            <div class="status-banner fade-in-up">
+                <span class="status-dot"></span>
+                <span><strong>Currently:</strong> Actively seeking full-time Data Analyst roles &mdash; open to remote
+                    &amp; on-site opportunities in India.</span>
+            </div>
+
+            <div class="timeline fade-in-up delay-1">
+                <div class="timeline-item glass-card hover-glow">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Junior Data Analyst Intern</h3>
+                                <h4>Vangrove Tech Private Limited</h4>
+                            </div>
+                            <div class="timeline-date">Aug 2025 – Jan 2026 | Hyderabad, India</div>
+                        </div>
+                        <ul class="timeline-bullets">
+                            <li>Conducted exploratory data analysis (EDA) using Python to identify key business KPIs,
+                                <strong>improving reporting efficiency by 15%</strong>.
+                            </li>
+                            <li>Automated and optimized ETL pipelines using SQL (MySQL), <strong>reducing manual effort
+                                    by 20+ hours/month</strong>.</li>
+                            <li>Designed and developed interactive <strong>Power BI dashboards</strong> to analyze sales
+                                performance and customer behavior.</li>
+                            <li>Performed data cleaning, transformation, and validation, ensuring <strong>99% data
+                                    accuracy</strong> in business reporting.</li>
+                            <li>Applied predictive modeling techniques using <strong>Scikit-learn</strong> for demand
+                                forecasting, supporting improved inventory planning.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="container">
+            <div class="section-header fade-in-up">
+                <h2>Key Projects</h2>
+            </div>
+            <div class="projects-grid fade-in-up delay-1">
+
+                <!-- Project 1 — Hotel Recommendation System -->
+                <article class="project-card glass-card hover-glow">
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span>Python</span><span>Machine Learning</span><span>Research</span>
+                        </div>
+                        <h3>Online Hotel Recommendation System</h3>
+                        <p>Developed a hybrid recommendation system using Random Forest and Naive Bayes to analyze user
+                            preferences and improve prediction accuracy.</p>
+                        <ul class="project-highlights">
+                            <li>Built end-to-end data pipelines for preprocessing large-scale datasets.</li>
+                            <li>Implemented sentiment analysis and price-based features.</li>
+                            <li>Published a research paper addressing cold-start problems.</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://ieeexplore.ieee.org/document/10029329" target="_blank"
+                                class="link-btn">IEEE Publication &rarr;</a>
+                            <a href="https://github.com/rupeshsilagani" target="_blank" class="link-btn"
+                                style="margin-left: 1rem;">GitHub &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 — Customer Trends Analysis -->
+                <article class="project-card glass-card hover-glow">
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span>SQL</span><span>Python</span><span>Power BI</span><span>EDA</span>
+                        </div>
+                        <h3>Customer Trends Data Analysis</h3>
+                        <p>Performed end-to-end data analysis of customer shopping behavior, purchasing patterns, and
+                            key demographics to drive sales growth.</p>
+                        <ul class="project-highlights">
+                            <li>Processed and cleaned transactional datasets using Pandas and SQL queries.</li>
+                            <li>Designed interactive Power BI dashboards tracking key sales KPIs and trends.</li>
+                            <li>Conducted segmentation analysis to identify high-value customer profiles.</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/rupeshsilagani/customer-trends-data-analysis-SQL-Python-PowerBI-main"
+                                target="_blank" class="link-btn">GitHub Repo &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3 — Influencer ROI Analysis -->
+                <article class="project-card glass-card hover-glow">
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span>Python</span><span>MySQL</span><span>Power BI</span><span>ROI Modeling</span>
+                        </div>
+                        <h3>Influencer ROI Auditor & Optimizer</h3>
+                        <p>Developed an auditing system to analyze social media campaign metrics, calculate return on
+                            investment (ROI), and optimize marketing budgets.</p>
+                        <ul class="project-highlights">
+                            <li>Engineered engagement rate and conversion ratio analytics in Python.</li>
+                            <li>Built relational database schemas in MySQL to audit influencer campaigns.</li>
+                            <li>Formulated budget allocation models to maximize overall campaign performance.</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/rupeshsilagani/Influencer-ROI-Analysis-and-Performance-Optimization"
+                                target="_blank" class="link-btn">GitHub Repo &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 4 — Hotel Bookings EDA -->
+                <article class="project-card glass-card hover-glow">
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span>Python</span><span>Exploratory Data Analysis</span><span>Pandas</span>
+                        </div>
+                        <h3>Hotel Bookings EDA</h3>
+                        <p>Conducted in-depth exploratory data analysis (EDA) on booking cancellation patterns to
+                            uncover seasonal demand shifts and reservation factors.</p>
+                        <ul class="project-highlights">
+                            <li>Identified main cancellation indicators using Pandas and NumPy.</li>
+                            <li>Visualized booking trends and seasonal correlations with Seaborn and Matplotlib.</li>
+                            <li>Extracted business insights to optimize hotel reservation and occupancy policy.</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/rupeshsilagani/Hotel_Bookings_Project" target="_blank"
+                                class="link-btn">GitHub Repo &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 5 — Sales Analysis -->
+                <article class="project-card glass-card hover-glow">
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span>SQL</span><span>Power BI</span><span>Sales Analytics</span><span>ETL</span>
+                        </div>
+                        <h3>Sales Analysis using SQL & Power BI</h3>
+                        <p>Developed an end-to-end sales analytics solution, querying transactional databases to track
+                            revenue streams, evaluate sales performance, and build interactive KPI dashboards.</p>
+                        <ul class="project-highlights">
+                            <li>Wrote optimized SQL queries to aggregate, clean, and extract historical sales data.</li>
+                            <li>Engineered key metrics in Power BI including year-over-year growth, product success
+                                rates, and regional performance.</li>
+                            <li>Derived actionable revenue insights to assist in inventory forecasting and sales
+                                strategy formulation.</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/rupeshsilagani/Sales-Analysis--using-SQL---Power-BI"
+                                target="_blank" class="link-btn">GitHub Repo &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="container fade-in-up">
+            <div class="section-header fade-in-up">
+                <h2>Certifications</h2>
+                <p>Verified credentials that validate my expertise in data science and analytics.</p>
+            </div>
+            <div class="cert-cards-grid fade-in-up delay-1">
+
+                <!-- Oracle Cloud -->
+                <div class="cert-card glass-card hover-glow">
+                    <div class="cert-ribbon" style="--ribbon-color: #C74634;">ORACLE</div>
+                    <div class="cert-icon-wrap" style="--cert-glow: rgba(199,70,52,0.3);">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#C74634" stroke-width="1.5" width="40" height="40">
+                            <path d="M12 2a10 10 0 1 0 0 20A10 10 0 0 0 12 2z" />
+                            <path d="M8 12h8M12 8v8" />
+                        </svg>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-category" style="color:#C74634;">Cloud · Data Science</span>
+                        <h3 class="cert-title">OCI 2023 Data Science Professional</h3>
+                        <p class="cert-issuer">Oracle Cloud Infrastructure</p>
+                    </div>
+                    <div class="cert-verified">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14"
+                            height="14">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                            <polyline points="22 4 12 14.01 9 11.01" />
+                        </svg>
+                        Verified
+                    </div>
+                </div>
+
+                <!-- IEEE Research -->
+                <div class="cert-card glass-card hover-glow">
+                    <div class="cert-ribbon" style="--ribbon-color: #00629B;">IEEE</div>
+                    <div class="cert-icon-wrap" style="--cert-glow: rgba(0,98,155,0.3);">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#00629B" stroke-width="1.5" width="40" height="40">
+                            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                        </svg>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-category" style="color:#00629B;">Research · Publication</span>
+                        <h3 class="cert-title">Hotel Recommendation Analytics</h3>
+                        <p class="cert-issuer">IEEE — ICCCNT 2023</p>
+                    </div>
+                    <div class="cert-verified">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14"
+                            height="14">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                            <polyline points="22 4 12 14.01 9 11.01" />
+                        </svg>
+                        Published
+                    </div>
+                </div>
+
+                <!-- Cisco -->
+                <div class="cert-card glass-card hover-glow">
+                    <div class="cert-ribbon" style="--ribbon-color: #1BA0D7;">CISCO</div>
+                    <div class="cert-icon-wrap" style="--cert-glow: rgba(27,160,215,0.3);">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#1BA0D7" stroke-width="1.5" width="40" height="40">
+                            <rect x="2" y="3" width="20" height="14" rx="2" />
+                            <path d="M8 21h8M12 17v4" />
+                            <path d="M7 8h2v4H7zM11 6h2v6h-2zM15 8h2v4h-2z" />
+                        </svg>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-category" style="color:#1BA0D7;">Networking · Analytics</span>
+                        <h3 class="cert-title">Data Analytics Essentials</h3>
+                        <p class="cert-issuer">Cisco Networking Academy</p>
+                    </div>
+                    <div class="cert-verified">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14"
+                            height="14">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                            <polyline points="22 4 12 14.01 9 11.01" />
+                        </svg>
+                        Verified
+                    </div>
+                </div>
+
+                <!-- ACM Hackathon -->
+                <div class="cert-card glass-card hover-glow">
+                    <div class="cert-ribbon" style="--ribbon-color: #a78bfa;">ACM</div>
+                    <div class="cert-icon-wrap" style="--cert-glow: rgba(167,139,250,0.3);">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="1.5" width="40" height="40">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-category" style="color:#a78bfa;">Competition · Achievement</span>
+                        <h3 class="cert-title">ACM Hackathon Certificate</h3>
+                        <p class="cert-issuer">Association for Computing Machinery</p>
+                    </div>
+                    <div class="cert-verified">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14"
+                            height="14">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                            <polyline points="22 4 12 14.01 9 11.01" />
+                        </svg>
+                        Awarded
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="container fade-in-up">
+            <div class="glass-card contact-card hover-glow">
+                <h2>Let's build something data-driven.</h2>
+                <p>I'm currently looking for new opportunities. Whether you have a question or just want to say hi, I'll
+                    try my best to get back to you!</p>
+                <div class="contact-details">
+                    <a href="mailto:rupeshsilagani@gmail.com" class="contact-link">📧 rupeshsilagani@gmail.com</a>
+                    <a href="tel:+917416756273" class="contact-link">📱 +91 7416756273</a>
+                    <a href="https://www.linkedin.com/in/rupesh-silagani-a6390326a/" target="_blank"
+                        class="contact-link">💼 LinkedIn</a>
+                    <span class="contact-link contact-location">📍 Hyderabad, India</span>
+                </div>
+                <a href="mailto:rupeshsilagani@gmail.com" class="btn-primary mt-4">Get In Touch</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="container">
+        <div class="footer-content">
+            <div class="logo">SR<span>.</span></div>
+            <p>Designed &amp; Built by Silagani Rupesh &copy; <span id="footer-year"></span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
